@@ -1,28 +1,22 @@
 # Hi, I'm Rishabh Sharma 👋
 
-I am aiming for a Machine learning/Data science/software engineering role. I work mostly in Python and SQL, practise data structures and algorithms in Python, and am learning to build APIs with Flask right now.
+I am a final-year Computer Science student aiming for a backend / software engineering role. I work mostly in Python and SQL, build APIs with Flask, and practise data structures and algorithms (737+ problems solved on CodeChef).
 
-I like understanding why a solution works, not only getting it to pass, so I compare approaches and their time and space trade-offs.  
+I like understanding why a solution works, not only getting it to pass, so I compare approaches and their time and space trade-offs.
 
+## 🛠️ Tech Stack
 
-### 🛠️ Tech Stack
-
-* **Languages:** Python, SQL
-* **Data Analysis:** Pandas, Excel, Power BI
-* **Backend:** Flask *(Learning)*
-* **Tools:** Git, GitHub
-
+- **Languages:** Python, SQL
+- **Backend:** Flask, REST APIs, Postman
+- **Databases:** PostgreSQL, MySQL, SQLite
+- **Data & ML:** Pandas, NumPy, Scikit-learn, XGBoost, NLTK, Matplotlib, Seaborn, Streamlit
+- **Tools:** Git, GitHub, Docker, Render
 
 ## Projects
-Still in the works. I am building projects I am proud of and will add them here when they are ready.
+
+- **Olist Delivery Risk Prediction** – predicts late e-commerce deliveries with Logistic Regression, Random Forest and XGBoost (0.84 ROC-AUC). Built with Python, PostgreSQL and Streamlit.
+- **VentureLens** – startup funding dashboard that shows funding trends and predicts if a startup will get another round. Built with Python, PostgreSQL, Scikit-learn, Streamlit and Plotly.
 
 ## Find me
-<p align="left">
-<a href="https://www.hackerrank.com/haruki_codes" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="haruki_codes" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/haruki_codes" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="haruki_codes" height="30" width="40" /></a>
-</p>
 
-
-
-
-<img src="https://i.pinimg.com/originals/ab/e5/57/abe557b5780fc93e83447ac60987d000.gif" width="50%" alt="Izzy Typing">
+(keep your HackerRank / LeetCode icons here)
