@@ -64,15 +64,6 @@ A startup funding dashboard that shows funding trends and predicts whether a sta
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Haruki-codee&show_icons=true&hide_border=true&theme=default" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Haruki-codee&layout=compact&hide_border=true" />
-</p>
-
----
-
 ## 📫 Contact 
 [![Email](https://img.shields.io/badge/Email-rinrishabhb@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rinrishabhb@gmail.com)
 
