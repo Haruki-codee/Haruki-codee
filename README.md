@@ -73,12 +73,7 @@ A startup funding dashboard that shows funding trends and predicts whether a sta
 
 ---
 
-## 📫 Find me
-
-[![GitHub](https://img.shields.io/badge/GitHub-Haruki--codee-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Haruki-codee)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/YOUR_LEETCODE_USERNAME)
-[![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/YOUR_HACKERRANK_USERNAME)
-[![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/YOUR_CODECHEF_USERNAME)
+## 📫 Contact 
 [![Email](https://img.shields.io/badge/Email-rinrishabhb@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rinrishabhb@gmail.com)
 
 ---
