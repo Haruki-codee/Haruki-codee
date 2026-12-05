@@ -1,44 +1,73 @@
-# Rishabh Sharma (`@Haruki-codee`)
+<h1 align="center">Hi, I'm Rishabh 👋 <sub>(Haruki online)</sub></h1>
 
-`Python` · `FastAPI` · `C++` · `Data Structures & Algorithms` · `Systems & Backend`
+<p align="center">
+  CS undergrad at RKGIT, Ghaziabad · Building backend systems and learning ML / AI<br>
+  <i>I learn by building things, breaking them, and fixing them.</i>
+</p>
 
-> Living Identity & engineering workspace — building independent backend tools, APIs, and clean developer interfaces.
-
-[![GitHub Profile](https://img.shields.io/badge/GitHub-@Haruki--codee-0a0c13?style=for-the-badge&logo=github&logoColor=f59e0b)](https://github.com/Haruki-codee)
-[![Live Interactive Identity](https://img.shields.io/badge/Interactive_Portfolio-Launch-0a0c13?style=for-the-badge&logo=vercel&logoColor=fcd34d)](https://haruki-codee.github.io/)
-
----
-
-## Contribution & Activity Telemetry
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Haruki-codee&theme=dark&background=0a0c13&border=f59e0b55&stroke=f59e0b&ring=f59e0b&fire=ea580c&currStreakLabel=fcd34d)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Haruki-codee&layout=compact&theme=dark&bg_color=0a0c13&border_color=f59e0b55&title_color=f59e0b&text_color=f1f5f9)
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=520&lines=Backend+%7C+Python+%7C+Flask;Learning+ML+and+Deep+Learning;Solving+DSA+problems+every+week" alt="typing intro" />
+</p>
 
 ---
 
-## Core Stack
+## 🧑‍💻 About me
 
-* **Languages:** Python, C++, JavaScript / TypeScript, HTML5 / CSS3
-* **Backend & APIs:** FastAPI, REST APIs, HTTP / Auth Workflows
-* **Foundations:** Data Structures & Algorithms, Recursion, Problem Solving
-* **Tooling:** Git, GitHub Gists, Linux / Windows CLI
-
----
-
-## Featured Work
-
-| Repository / Project | Focus | Stack | Link |
-| :--- | :--- | :--- | :--- |
-| **sentinel-api-gateway** | Rate limiting, auth middleware, request routing | `Python` `FastAPI` | [Repo](https://github.com/Haruki-codee) |
-| **chronos-kv-store** | In-memory key-value engine with TTL & persistence | `C++` `Systems` | [Repo](https://github.com/Haruki-codee) |
-| **algo-arena-templates** | Clean recursive & graph problem templates | `Python` `DSA` | [Repo](https://github.com/Haruki-codee) |
-| **pulse-cli-monitor** | Terminal telemetry & process snapshot helper | `Python` `CLI` | [Repo](https://github.com/Haruki-codee) |
+- 🎓 B.Tech in Computer Science Engineering @ **RKGIT, Ghaziabad** (2023 – 2027)
+- 🛠️ I build backend apps with **Python, Flask and SQL**
+- 🧠 Now going deep into **Machine Learning, AI and Deep Learning**
+- 🧩 Practising **DSA** regularly (737+ problems solved on CodeChef)
+- 🚀 Looking for **SWE / AI internships** and learning every day
 
 ---
 
-## Full Interactive Version
+## 🧰 Tech stack
 
-The full Obsidian Amber interface—complete with the **VU Spectrum / Heatmap toggle**, section view filters, and custom project picker—lives in my web build:
+<p>
+  <img src="https://skillicons.dev/icons?i=py,flask,sqlite,mysql,js,ts,html,css,docker,git,github,githubactions,linux&theme=dark" />
+</p>
 
-* **Source & GitHub Pages:** Push your `index.html` to a repository (such as `Haruki-codee.github.io` or a `portfolio` repo) and enable **Settings → Pages** to publish it live.
+**ML / Data:** NumPy · Matplotlib · scikit-learn · Pandas
+
+---
+
+## 📂 Projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| 🚢 **[Shipyard](https://github.com/Haruki-codee/REPO-NAME)** | Kanban board for dev and ops work, with a CI/CD pipeline | Flask, TypeScript, JavaScript, HTML, CSS, GitHub Actions |
+| 🔭 **[VentureLens](https://github.com/Haruki-codee/REPO-NAME)** | ONE LINE: what VentureLens does | ADD STACK |
+| 📦 **[Olist Delivery Risk Prediction](https://github.com/Haruki-codee/REPO-NAME)** | Predicts which orders are at risk of late delivery | Python, SQL, ML |
+| ✅ **[Task Manager](https://github.com/Haruki-codee/REPO-NAME)** | Task app with a Flask API and a SQLite database | Flask, SQLite, JavaScript |
+| ⌨️ **[Task Tracker CLI](https://github.com/Haruki-codee/REPO-NAME)** | Add, update, delete and list tasks from the terminal | Python |
+
+---
+
+## 📊 GitHub stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Haruki-codee&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Haruki-codee&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+## 🌱 Currently
+
+- 🔭 Building: ML projects and improving Shipyard
+- 📚 Learning: Deep Learning, DSA (Striver sheet)
+- 💬 Ask me about: Python, Flask, SQL, Docker
+
+---
+
+## 🔗 Find me
+
+<p>
+  <a href="https://YOUR-PORTFOLIO-LINK"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://leetcode.com/u/YOUR-LEETCODE"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
+  <a href="https://www.hackerrank.com/profile/YOUR-HACKERRANK"><img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" /></a>
+  <a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
+
+<p align="center">⭐ Thanks for stopping by!</p>
